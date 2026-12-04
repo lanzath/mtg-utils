@@ -1,0 +1,41 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Small phones still fit the two headline nav labels. */
+  --breakpoint-xs: 25rem;
+}
+
+@layer base {
+  html,
+  body,
+  #app {
+    height: 100%;
+  }
+
+  body {
+    /* Phones with a notch: keep content out of the unsafe area. */
+    padding: env(safe-area-inset-top) env(safe-area-inset-right)
+      env(safe-area-inset-bottom) env(safe-area-inset-left);
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button {
+    touch-action: manipulation;
+    user-select: none;
+  }
+}
+
+/* Digits keep a fixed width so the life total does not jitter while it changes. */
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

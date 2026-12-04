@@ -1,0 +1,25 @@
+{
+  "name": "mtg-utils",
+  "version": "1.0.0",
+  "description": "Utilitários para Magic: The Gathering — contador de vida, D20 e cara ou coroa",
+  "license": "ISC",
+  "author": "lanza",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "animejs": "^5.0.0",
+    "preact": "^11.2.0"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.6",
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}
